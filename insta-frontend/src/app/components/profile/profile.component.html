@@ -1,0 +1,73 @@
+<div class="profile">
+
+  <!-- HEADER -->
+  <div class="profile-header">
+
+    <!--  CLICKABLE PROFILE PIC -->
+    <div class="profile-pic-wrapper">
+
+      <!-- hidden input -->
+      <input 
+        type="file" 
+        hidden 
+        #fileInput 
+        (change)="onFileSelected($event)" 
+      />
+
+      <!-- image -->
+      <img 
+        [src]="user.profilePic || 'https://i.pravatar.cc/150'" 
+        class="profile-pic"
+        (click)="fileInput.click()"
+      />
+
+    </div>
+
+    <!-- USER INFO -->
+    <div class="profile-info">
+      <h2>{{ user.username }}</h2>
+
+     <div class="stats">
+  <span><strong>{{ posts.length }}</strong> posts</span>
+  <span><strong>{{ followers }}</strong> followers</span>
+  <span><strong>{{ following }}</strong> following</span>
+</div>
+
+      <!-- EDIT BUTTON -->
+      <button (click)="enableEdit()">Edit Profile</button>
+
+    </div>
+
+  </div>
+
+  <!--  EDIT FORM -->
+  <div *ngIf="editMode" class="edit-box">
+
+    <input 
+      [(ngModel)]="editName"
+      placeholder="Full Name"
+    />
+
+    <input 
+      [(ngModel)]="editEmail"
+      placeholder="Email"
+    />
+
+    <button (click)="saveProfile()">Save</button>
+    <button (click)="cancelEdit()">Cancel</button>
+
+  </div>
+
+  <!-- NAME -->
+  <p class="name">{{ user.fullName }}</p>
+
+  <!-- POSTS GRID -->
+  <div class="grid">
+    <img 
+      *ngFor="let post of posts" 
+      [src]="post.image" 
+      class="grid-img" 
+    />
+  </div>
+
+</div>

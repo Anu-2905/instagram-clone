@@ -1,0 +1,87 @@
+/* Page center */
+.page {
+  height: 100vh;
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main card */
+.card {
+  width: 350px;
+  background: white;
+  padding: 30px;
+  border: 1px solid #dbdbdb;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Logo */
+.logo {
+  width: 70px;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  background: #fafafa;
+  font-size: 14px;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 25px;
+  border: none;
+  background: #0095f6;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Disabled button */
+button:disabled {
+  background: #b2dffc;
+  cursor: not-allowed;
+}
+
+/* Error */
+.error {
+  color: #ed4956;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* Forgot */
+.forgot {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* Bottom card */
+.signup-card {
+  width: 350px;
+  margin-top: 15px;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #dbdbdb;
+  border-radius: 10px;
+  background: white;
+}
+
+/* Link */
+.signup-card span {
+  color: #0095f6;
+  font-weight: 500;
+  cursor: pointer;
+}

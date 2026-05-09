@@ -1,0 +1,64 @@
+.explore {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  background: #fff;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* USER CARD */
+.user-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* LEFT SIDE */
+.user-card .avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.user-card .info {
+  flex: 1;
+}
+
+.user-card .info h4 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.user-card .info p {
+  margin: 0;
+  font-size: 12px;
+  color: gray;
+}
+
+/* BUTTONS */
+.follow-btn {
+  background: #0095f6;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.following-btn {
+  background: #efefef;
+  color: black;
+  border: none;
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}

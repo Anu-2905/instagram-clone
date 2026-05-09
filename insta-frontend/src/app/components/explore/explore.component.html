@@ -1,0 +1,47 @@
+<div class="explore">
+
+  <h2>Explore Users</h2>
+
+  <div *ngIf="users.length === 0" class="empty">
+  No users found 😢
+</div>
+
+<div *ngFor="let user of users" class="user-card">
+    <!-- 👤 PROFILE PIC -->
+    <img 
+      [src]="user.profilePic || 'https://i.pravatar.cc/100?img=' + user.id" 
+      class="avatar"
+    />
+
+    <!-- 🧑 USER INFO -->
+    <div class="info">
+      <h4>{{ user.username }}</h4>
+      <p>{{ user.fullName }}</p>
+    </div>
+
+    <!-- 🚫 HIDE BUTTON FOR LOGGED-IN USER -->
+    <ng-container *ngIf="user.id !== currentUser?.id">
+
+      <!-- ➕ FOLLOW -->
+      <button 
+        *ngIf="!user.following" 
+        (click)="follow(user)"
+        class="follow-btn"
+      >
+        Follow
+      </button>
+
+      <!-- ✅ FOLLOWING -->
+      <button 
+        *ngIf="user.following" 
+        (click)="unfollow(user)"
+        class="following-btn"
+      >
+        Following
+      </button>
+
+    </ng-container>
+
+  </div>
+
+</div>

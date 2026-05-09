@@ -1,0 +1,85 @@
+<div class="app">
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <span class="icon" (click)="goToUpload()">➕</span>
+    <h2 class="logo">Instagram</h2>
+    <span class="icon">❤️</span>
+  </div>
+
+  <!-- STORIES -->
+  <div class="stories">
+    <div class="story" *ngFor="let s of [1,2,3,4,5,6,7,8]">
+      <img [src]="'https://i.pravatar.cc/100?img=' + s" />
+      <p>user{{s}}</p>
+    </div>
+  </div>
+
+  <!-- FEED -->
+  <div class="feed">
+
+    <!-- EMPTY -->
+    <div *ngIf="posts.length === 0" class="empty">
+      No posts yet 😢<br />
+      Start by uploading your first post!
+    </div>
+
+    <!-- POSTS -->
+    <div *ngFor="let post of posts; trackBy: trackById" class="post">
+
+      <div class="post-header">
+        <img src="https://i.pravatar.cc/50" class="avatar" />
+        <span class="username">{{ post.username }}</span>
+      </div>
+
+      <img 
+        *ngIf="post.image"
+        [src]="post.image"
+        class="post-img"
+      />
+
+      <div class="post-actions">
+        <span (click)="toggleLike(post)">
+          {{ post.liked ? '❤️' : '🤍' }}
+        </span>
+        <span>💬</span>
+        <span>📤</span>
+      </div>
+
+      <div class="likes" *ngIf="post.likes">
+        {{ post.likes }} likes
+      </div>
+
+      <div class="post-caption">
+        <strong>{{ post.username }}</strong>
+        {{ post.caption }}
+      </div>
+
+      <!-- COMMENTS -->
+      <div class="comments">
+
+        <div *ngFor="let c of commentsMap[post.id]" class="comment">
+          {{ c.text }}
+        </div>
+
+        <div class="add-comment">
+          <input [(ngModel)]="newComment[post.id]" placeholder="Add a comment..." />
+          <button (click)="addComment(post.id)">Post</button>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- 🔻 BOTTOM NAV -->
+  <div class="bottom-nav">
+    <span routerLink="/home">🏠</span>
+    <span>🎬</span>
+    <span (click)="goToUpload()">➕</span>
+    <span routerLink="/explore">🔍</span>
+    <span (click)="goToProfile()">👤</span>
+  </div>
+
+</div>

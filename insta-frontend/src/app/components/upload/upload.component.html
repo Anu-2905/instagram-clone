@@ -1,0 +1,18 @@
+<div class="upload-container">
+
+  <h2>Create Post</h2>
+
+  <input type="file" (change)="onFileSelected($event)" />
+
+  <textarea
+    [(ngModel)]="caption"
+    placeholder="Write a caption..."
+  ></textarea>
+
+  <button (click)="uploadPost()">Upload</button>
+
+  <p class="error" *ngIf="errorMessage">
+    {{ errorMessage }}
+  </p>
+
+</div>

@@ -1,0 +1,48 @@
+<div class="page">
+
+  <div class="card">
+
+    <!-- Logo -->
+    <img src="assets/images/instagram1.jpg" class="logo" />
+
+    <!-- Form -->
+    <form #loginForm="ngForm" (ngSubmit)="onLogin()">
+
+      <input 
+        type="text" 
+        [(ngModel)]="username" 
+        name="username" 
+        placeholder="Username"
+        required
+      >
+
+      <input 
+        type="password" 
+        [(ngModel)]="password" 
+        name="password" 
+        placeholder="Password"
+        autocomplete="current-password"
+        required
+      >
+
+      <!-- ✅ ONLY ONE BUTTON -->
+      <button type="submit" [disabled]="loginForm.invalid">
+        Log in
+      </button>
+
+      <div class="error" *ngIf="errorMessage">
+        {{ errorMessage }}
+      </div>
+
+    </form>
+
+    <p class="forgot">Forgot password?</p>
+
+  </div>
+
+  <!-- Bottom card -->
+  <div class="signup-card">
+    <span routerLink="/signup">Create new account</span>
+  </div>
+
+</div>

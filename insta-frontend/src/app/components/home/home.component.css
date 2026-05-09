@@ -1,0 +1,178 @@
+/* 🌍 GLOBAL */
+body {
+  margin: 0;
+  background: #fafafa;
+  font-family: Arial, sans-serif;
+}
+
+/* 📱 MAIN CONTAINER */
+.app {
+  max-width: 500px;
+  margin: auto;
+  background: #fff;
+  min-height: 100vh;
+  border: 1px solid #ddd;
+}
+
+/* 🔝 NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 10;
+}
+
+.logo {
+  font-family: cursive;
+  font-size: 22px;
+}
+
+/* ✅ FIXED ICON (merged + clickable) */
+.icon {
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 10;
+  position: relative;
+}
+
+/* 🔥 STORIES */
+.stories {
+  display: flex;
+  overflow-x: auto;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.story {
+  text-align: center;
+  margin-right: 12px;
+  cursor: pointer;
+}
+
+.story img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  border: 3px solid #ff0066;
+  padding: 2px;
+}
+
+.story p {
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* 📸 FEED */
+.feed {
+  padding-bottom: 70px;
+}
+
+/* 📦 POST CARD */
+.post {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ddd;
+  background: #fff;
+}
+
+/* 👤 POST HEADER */
+.post-header {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* 🖼 IMAGE */
+.post-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* ❤️ ACTIONS */
+.post-actions {
+  display: flex;
+  gap: 15px;
+  padding: 10px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* 📝 CAPTION */
+.post-caption {
+  padding: 0 10px 10px;
+  font-size: 14px;
+}
+
+/* 💬 COMMENTS */
+.comments {
+  padding: 0 10px 10px;
+}
+
+.comment {
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.add-comment {
+  display: flex;
+  margin-top: 5px;
+}
+
+.add-comment input {
+  flex: 1;
+  padding: 5px;
+  border: 1px solid #ddd;
+}
+
+.add-comment button {
+  background: #0095f6;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* 🔻 BOTTOM NAV */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 500px;
+  max-width: 100%;
+  display: flex;
+  justify-content: space-around;
+  background: #fff;
+  padding: 10px 0;
+  border-top: 1px solid #ddd;
+  font-size: 22px;
+
+  z-index: 9999; /* 🔥 FIX: ensures clicks always work */
+}
+
+.bottom-nav span {
+  cursor: pointer;
+  z-index: 1000;
+  position: relative;
+}
+
+/* 📱 MOBILE RESPONSIVE */
+@media (max-width: 500px) {
+  .app {
+    border: none;
+  }
+
+  .bottom-nav {
+    width: 100%;
+  }
+}

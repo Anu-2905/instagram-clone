@@ -1,0 +1,92 @@
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fafafa;
+}
+
+.login-box {
+  width: 350px;
+  background: white;
+  border: 1px solid #dbdbdb;
+  padding: 30px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.logo {
+  width: 70px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border: 1px solid #dbdbdb;
+  border-radius: 6px;
+  background-color: #fafafa;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #a8a8a8;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #0095f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #1877f2;
+}
+
+/* SIGNUP TEXT (below password/button) */
+.signup-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.signup-text span {
+  color: #0095f6;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.signup-text span:hover {
+  text-decoration: underline;
+}
+
+/* FORGOT PASSWORD */
+.forgot {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #00376b;
+  cursor: pointer;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+.error {
+  color: #ed4956;
+  font-size: 12px;
+  margin-top: 10px;
+  text-align: center;
+}
